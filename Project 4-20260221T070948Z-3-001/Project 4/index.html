@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://sets.hugeicons.com/YOUR-SET-ID.css" crossorigin="anonymous">
+</head>
+<body>
+    <div class="home">
+        <div class="b1">
+            <img src="images/logo.svg" alt="logo">
+            <img src="images/home.svg" alt="home" class="svg home1">
+            <input type="text" placeholder="What do you want to play?"> <img src="images/search.svg" alt="search" class="svg search"></input>
+        </div>
+        <div class="b2">
+            <div>Premium</div>
+            <div>Support</div>
+            <div>Download</div>
+            <div>|</div>
+        </div>
+        <div class="b3">
+            <div><img src="images/download.svg" alt="download"> install app</div>
+            <a href="#">Sign up</a>
+            <button class="button btn2">Log in</button>
+        </div>
+    </div>
+    <div class="container">
+        <div class="box1">
+            <div class="box1_1"> 
+                <h4>Your Library</h4>
+                <button type="button">+ Create</button>
+            </div>
+            <div class="box1_2">
+                <div class="t1">
+                    <h4>Create your first playlist</h4>
+                    <div>It's easy, we will help you</div>
+                </div>
+                <button class="button">Create Playlist</button>
+            </div>
+            <div class="box1_2">
+                <div class="t1">
+                    <h4>Let find some podcasts to follow</h4>
+                    <div>we will keep updated on new episodes</div>
+                </div>
+                <button class="button btn1">Browse podcasts</button>
+            </div>
+        </div>
+        <div class="box2">
+            <div class="text">Popular albums and singles</div>
+            <div class="cardContainer">
+                <div class="card">
+                    <img src="images/song1.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Yeh Jawaani Hai Deewani</div>
+                    <div class="text2">Pritam</div>
+                </div>
+                <div class="card">
+                    <img src="images/song2.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <audio id="audio" src="songs/Finding Her.mp3"></audio>
+                    <div class="text1">Finding Her</div>
+                    <div class="text2">Kushagra, Bharath, Saaheal</div>
+                </div>
+                <div class="card">
+                    <img src="images/song3.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <audio id="audio" src="songs/Raanjhan-Do Patti .mp3"></audio>
+                    <div class="text1">Raanjhan(From "Do Patti")</div>
+                    <div class="text2">Sachet-Parampara, Parampara Tandon,...</div>
+                </div>
+                <div class="card">
+                    <img src="images/song4.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Ultimate Love Songs - Arjit Singh</div>
+                    <div class="text2">Arjit Singh</div>
+                </div>
+                <div class="card">
+                    <img src="images/song5.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Bollywood Central</div>
+                    <div class="text2">jab baje toh seedha...</div>
+                </div>
+                <div class="card">
+                    <img src="images/song6.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <audio id="audio" src="songs/Sapphire.mp3"></audio>
+                    <div class="text1">Sapphire</div>
+                    <div class="text2">Ed Sheeren</div>
+                </div>
+                <div class="card">
+                    <img src="images/song7.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Aashiqui 2</div>
+                    <div class="text2">Mithoon, Ankit Tiwari, Jeet Gannguli</div>
+                </div>
+                <div class="card">
+                    <img src="images/song8.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Tujhe Kitna Chahne Lage</div>
+                    <div class="text2">Arjit Singh, Mithoon</div>
+                </div>
+                <div class="card">
+                    <img src="images/song9.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Saiyaara (From Saiyaara) </div>
+                    <div class="text2">Tanishk Bagchi, Faheem Abdullah, Arslan Niza...</div>
+                </div>
+                <div class="card">
+                    <img src="images/song10.jpg" alt="song">
+                    <img src="images/play.svg" alt="play" class="play">
+                    <div class="text1">Pal Pal Dil Ke Pass - From "Blackmail"</div>
+                    <div class="text2">Kishore Kumar</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="playbar">
+        <div class="songinfo">
+            <img id="songImage" src="" alt="song cover" />
+            <div class="details">
+              <span id="songTitle">Song Name</span>
+            </div>
+        </div>
+        <div class="songbuttons">
+            <img src="images/previous.svg" alt="previous" id="prevBtn">
+            <img src="images/playbutton.svg" alt="play" id="playBtn">
+            <img src="images/next.svg" alt="next" id="nextBtn">
+        </div>
+        <div class="progress">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="seekBar" value="0" />
+            <span id="totalDuration"></span>
+          </div> 
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
