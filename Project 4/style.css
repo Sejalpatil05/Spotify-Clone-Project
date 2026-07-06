@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background-color: black;
+}
+
+:root {
+    --bgColor: black;
+    --bgColor1: rgb(34, 34, 34);
+    --bgColor3: rgb(19, 18, 18);
+    --color: white;
+    --radius: 40px;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+}
+
+.b1 {
+    display: flex;
+    gap: 30px;
+    margin: 5px;
+    padding: 10px;
+}
+
+.b1 input {
+    width: 430px;
+    border-radius: var(--radius);
+    padding: 5px;
+    padding-left: 55px;
+    background-color: var(--bgColor1);
+    border: none;
+    font-size: 16px;
+    color: var(--color);
+}
+
+.b1 .search {
+    position: absolute;
+    left: 175px;
+    top: 25px;
+}
+
+.b1 .svg {
+    width: 27px;
+    background-color: var(--bgColor1);
+}
+
+.b1 .home1 {
+    border: 1px solid var(--bgColor);
+    border-radius: 50%;
+    padding: 10px;
+    background-color: var(--bgColor1);
+}
+
+.b2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: rgb(109, 107, 107);
+    font-weight: bolder;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.b2 div:hover {
+    color: var(--color);
+}
+
+.b3 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: rgb(109, 107, 107);
+    font-weight: bolder;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.b3 div:hover,
+a:hover {
+    color: var(--color);
+}
+
+.b3 a:hover {
+    color: var(--color);
+}
+
+.b3 img {
+    width: 15px;
+    height: 15px;
+}
+
+.b3 a {
+    color: rgb(109, 107, 107);
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.b3 .btn2 {
+    width: 100px;
+    font-weight: bold;
+    padding: 10px;
+    height: 50px;
+}
+
+.container {
+    display: flex;
+}
+
+.box1 {
+    width: 25vw;
+    border: 1px solid --bgColor1;
+    color: var(--color);
+    border-radius: 8px;
+    background-color: var(--bgColor3);
+    padding: 0px 5px 0px;
+    height: 470px;
+    margin-left: 8px;
+}
+
+.box1_1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;
+    padding: 10px;
+    background-color: var(--bgColor3);
+}
+
+.box1_1 h4 {
+    background-color: var(--bgColor3);
+}
+
+.box1_1 button {
+    color: var(--color);
+    border-radius: var(--radius);
+    background-color: var(--bgColor1);
+    width: 100px;
+    padding: 10px;
+    border: none;
+    font-weight: bolder;
+    font-family: sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.box1_2 {
+    background-color: var(--bgColor1);
+    margin: 5px;
+    padding: 10px 20px 5px;
+    border-radius: 10px;
+    line-height: 70px;
+}
+
+.t1 {
+    line-height: 30px;
+}
+
+.t1 h4 {
+    background-color: var(--bgColor1);
+}
+
+.t1 div {
+    font-size: 14px;
+    background-color: var(--bgColor1);
+}
+
+.button {
+    color: var(--bgColor);
+    background-color: var(--color);
+    border-radius: var(--radius);
+    padding: 8px;
+    border: none;
+    font-weight: bolder;
+    font-size: 14px;
+    width: 125px;
+    cursor: pointer;
+}
+
+.box1_2 .btn1 {
+    width: 155px;
+}
+
+.box2 {
+    width: 75vw;
+    border: 1px solid --bgColor1;
+    color: var(--color);
+    border-radius: 8px;
+    background-color: var(--bgColor3);
+    padding: 20px;
+    margin: 0px 8px 0px 8px;
+}
+
+.box2 .text {
+    font-size: 20px;
+    font-weight: 600;
+    background-color: var(--bgColor3);
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    padding: 15px;
+    background-color: var(--bgColor3);
+    overflow: auto;
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0);
+    font-weight: 400;
+    line-height: 23px;
+    width: 170px;
+    height: 240px;
+    padding: 10px;
+    position: relative;
+}
+
+.card:hover {
+    background-color: var(--bgColor1);
+    border-radius: 8px;
+}
+
+.card:hover .play {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.card .play {
+    position: absolute;
+    top: 50%;
+    left: 73%;
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    transform: translate(-50%, -50%);
+}
+
+.card img {
+    width: 160px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.text1 {
+    font-size: 16px;
+    background-color: rgba(0, 0, 0, 0);
+    width: 150px;
+}
+
+.text2 {
+    font-size: 14px;
+    color: #b3b3b3;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.card div:hover {
+    background-color: rgba(0, 0, 0, 0);
+    text-decoration: underline;
+}
+
+.playbar {
+    background-color: var(--bgColor);
+    color: var(--color);
+    height: 72px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+    display: none;
+    padding: 0px 20px;
+}
+
+.playbar.show {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.songinfo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.songinfo img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.songinfo .details {
+    display: flex;
+    flex-direction: column;
+}
+
+.songbuttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  #seekBar {
+    width: 300px;
+  }
