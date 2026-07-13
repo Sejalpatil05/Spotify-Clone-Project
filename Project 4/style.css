@@ -183,6 +183,11 @@ a:hover {
     cursor: pointer;
 }
 
+.btn2 a{
+    background-color: var(--color);
+    color: var(--bgColor);
+}
+
 .box1_2 .btn1 {
     width: 155px;
 }
@@ -316,6 +321,54 @@ a:hover {
     gap: 10px;
   }
   
-  #seekBar {
+#seekBar {
     width: 300px;
   }
+
+.login{
+    display: block;
+    margin: auto;
+    margin-top: 25vh;
+}
+
+.login img{
+    display: block;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.login h1{
+    color: var(--color);
+    padding-bottom: 20px;
+    font-size: 50px;
+}
+
+.login label{
+    color: var(--color);
+    font-weight: bold;
+    line-height: 40px;
+}
+
+.login input{
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 0.5px  solid;
+    border-radius: 4px;
+    background-color: var(--bgColor);
+    color: var(--color);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.login button{
+    width: 320px;
+    padding: 15px;
+    border-radius: var(--radius);
+    border: none;
+    background-color: #1ed760;
+    color: var(--bgColor);
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+}
